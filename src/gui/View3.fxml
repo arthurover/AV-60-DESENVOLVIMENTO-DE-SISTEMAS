@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Circle?>
+
+<AnchorPane prefHeight="500.0" prefWidth="500.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="gui.ViewControllers">
+   <children>
+      <Button layoutX="221.0" layoutY="117.0" mnemonicParsing="false" onAction="#IRCIMABLACK" text="Cima" />
+      <Button layoutX="42.0" layoutY="250.0" mnemonicParsing="false" onAction="#IRESQUERDABLACK" text="Esquerda" />
+      <Button layoutX="219.0" layoutY="376.0" mnemonicParsing="false" onAction="#IRBAIXOBLACK" text="Baixo" />
+      <Button layoutX="398.0" layoutY="250.0" mnemonicParsing="false" onAction="#IRDIREITABLACK" text="Direita" />
+      <Button layoutX="29.0" layoutY="33.0" mnemonicParsing="false" onAction="#switchScene1" text="Cena 1" />
+      <Button layoutX="29.0" layoutY="69.0" mnemonicParsing="false" onAction="#switchScene2" text="Cena 2" />
+      <Button layoutX="29.0" layoutY="105.0" mnemonicParsing="false" onAction="#switchScene4" text="Cena 4" />
+      <Circle fx:id="sebo3" layoutX="250.0" layoutY="250.0" radius="36.0" stroke="BLACK" strokeType="INSIDE" />
+      <Label layoutX="204.0" layoutY="21.0" prefHeight="72.0" prefWidth="93.0" text="    Cena 3" />
+   </children>
+</AnchorPane>
